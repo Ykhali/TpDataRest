@@ -3,6 +3,8 @@ package com.example.tpdatarest.models;
 import jakarta.persistence.*;;
 import lombok.*;
 
+import java.util.List;
+
 @Entity
 @Data
 @AllArgsConstructor
@@ -16,4 +18,7 @@ public class Centre {
 
     private String nom_centre;
     private String adresse;
+
+    @OneToMany
+    private List<Etudiant> etudiants;
 }
